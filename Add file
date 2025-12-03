@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Portfolio - Brian Kipkorir</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #111;
+      padding: 40px 20px;
+      text-align: center;
+      color: white;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      opacity: 0.8;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .project-card h3 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+    }
+    .project-card p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+    .project-card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #0066cc;
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 40px;
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Brian Kipkorir</h1>
+    <p>Data Analyst • Python • SQL • Power BI</p>
+  </header>
+
+  <section class="section">
+    <h2>About Me</h2>
+    <p>
+      I am an aspiring data analyst passionate about transforming raw data into meaningful insights. I work with Python, SQL, Excel, and Power BI to build simple yet impactful data projects. I am open for freelance data cleaning, dashboard creation, and analysis gigs.
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Sales Data Cleaning (Python)</h3>
+        <p>A simple project where I cleaned messy retail sales data using pandas, handled missing values, and generated summary insights.</p>
+        <a href="#">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Customer Insights Dashboard (Power BI)</h3>
+        <p>A Power BI dashboard visualizing customer behavior, purchase frequency, and revenue patterns.</p>
+        <a href="#">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>School Performance Analysis (Excel)</h3>
+        <p>Analyzed student performance data and created clean charts, pivot tables, and trends.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Contact Me</h2>
+    <p>Email: <strong>your.email@example.com</strong></p>
+    <p>LinkedIn: <a href="#">Your LinkedIn Profile</a></p>
+  </section>
+
+  <footer>
+    © 2025 Brian Kipkorir — Data Portfolio
+  </footer>
+</body>
+</html>
